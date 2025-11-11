@@ -22,7 +22,7 @@ local Ui = {
 		["Desktop"] = UDim2.fromOffset(600, 400),
 	},
 	BaseConfig = {
-		Theme = "MossadSpy",
+		Theme = "DarkTheme",
 		NoScroll = true,
 	},
 	OptionTypes = {
@@ -396,7 +396,7 @@ function Ui:DisplayJewcent()
     local JEWCENTDELAY = Rand:NextInteger(1, 5)
 
 	--// Title
-	local Title = `Mossad Spy | JEWCENT: %{JEWCENT}`
+	local Title = `Mossad Spy | JEWCENT: {JEWCENT}%`
 	local Seasonal = self:TurnSeasonal(Title)
     Window:SetTitle(Seasonal)
 

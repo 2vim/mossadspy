@@ -2,7 +2,7 @@
 local Configuration = {
 	UseWorkspace = false, 
 	NoActors = false,
-	FolderName = "Mossad Spy",
+	FolderName = "Sigma Spy",
 	RepoUrl = "https://raw.githubusercontent.com/2vim/mossadspy/refs/heads/main",
 	ParserUrl = "https://raw.githubusercontent.com/depthso/Roblox-parser/refs/heads/main/dist/Main.luau"
 }
@@ -26,29 +26,7 @@ local Services = setmetatable({}, {
 
 --// Files module
 local Files = (function()
-	-- Try to load Files.lua from the configured RepoUrl first, fall back to local disk.
-	local RepoUrl = Configuration.RepoUrl
-	local Content = nil
-
-	if RepoUrl then
-		local Ok, Res = pcall(function()
-			return game:HttpGet(RepoUrl .. "/lib/Files.lua")
-		end)
-		if Ok and Res and #Res > 0 then
-			Content = Res
-		end
-	end
-
-	-- fallback to local file if HTTP fetch failed or was unavailable
-	if not Content and type(isfile) == "function" and isfile("lib/Files.lua") then
-		Content = readfile("lib/Files.lua")
-	end
-
-	assert(Content, "Failed to load lib/Files.lua from RepoUrl and local disk")
-
-	local Closure, Err = loadstring(Content, "Files")
-	assert(Closure, "Failed to compile lib/Files.lua: " .. tostring(Err))
-	return Closure()
+	--INSERT: @lib/Files.lua
 end)()
 Files:PushConfig(Configuration)
 Files:Init({
@@ -96,9 +74,10 @@ Files:LoadModules(Modules, {
 	Services = Services
 })
 
+--// ReGui Create window
 local Window = Ui:CreateMainWindow()
 
---// Check if Mossad spy is supported
+--// Check if Sigma spy is supported
 local Supported = Process:CheckIsSupported()
 if not Supported then 
 	Window:Close()

@@ -1,20 +1,20 @@
-# Sigma-Spy
+# mossadspy
 A complete Remote Spy with an incredible parser that captures incoming and outgoing remotes data with Actor support!
 
 ## Loadstring
 ```lua
---// Sigma Spy @depso
+--// Mossad Spy @depso
 loadstring(game:HttpGet("https://raw.githubusercontent.com/2vim/mossadspy/refs/heads/main/Main.lua"))()
 ```
 
 ## Notices 🔔
-- Sigma Spy will have bugs, please report any bugs by opening an [issue](https://github.com/2vim/mossadspy/issues) on Github
+- Mossad Spy will have bugs, please report any bugs by opening an [issue](https://github.com/2vim/mossadspy/issues) on Github
 - If you gave a suggestion, please post it in the [discussions](https://github.com/2vim/mossadspy/discussions)
-- If you have issues with the executor's comm library (get_comm_channel, create_comm_channel), enable `ForceUseCustomComm` in Sigma Spy/Config.lua which is found in your Executor's workspace folder after running
+- If you have issues with the executor's comm library (get_comm_channel, create_comm_channel), enable `ForceUseCustomComm` in Mossad Spy/Config.lua which is found in your Executor's workspace folder after running
 - AWP and Zenith is recommended to use as of 11/06/25
 
 ## Features ⚡
-These are some of the many features Sigma Spy has
+These are some of the many features Mossad Spy has
 | | |
 | ------------ | ------------- |
 | **Actors** support | **Keybinds** for toggling options
@@ -56,7 +56,7 @@ These are some of the many features Sigma Spy has
   </tr>
   <tr>
     <td><b>ForceUseCustomComm</b></td>
-    <td>Forces Sigma Spy to use the built-in comm library. 
+    <td>Forces Mossad Spy to use the built-in comm library. 
 	This is automatically used if you executor does not support it</td>
   </tr>
   <tr>
@@ -82,7 +82,7 @@ These are some of the many features Sigma Spy has
 </table>
 
 ## Required functions ⚠️
-Sigma spy will prompt you if your executor does not support it.
+Mossad spy will prompt you if your executor does not support it.
 Your executor must support these functions in order for it to function:
 | Required | Optional |
 | ------------ | ------------- |
