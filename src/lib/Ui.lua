@@ -115,8 +115,7 @@ function Ui:CheckScale()
 	local BaseConfig = self.BaseConfig
 	local Scales = self.Scales
 
-	local IsMobile = ReGui:IsMobileDevice()
-	local Device = IsMobile and "Mobile" or "Desktop"
+	local Device = "Desktop"
 
 	BaseConfig.Size = Scales[Device]
 end
@@ -1410,5 +1409,6 @@ function Ui:CreateLog(Data: Log)
 		self:SetFocusedRemote(Data)
 	end
 end
+
 
 return Ui
